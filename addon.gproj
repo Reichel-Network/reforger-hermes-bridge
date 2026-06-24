@@ -1,0 +1,12 @@
+GameProject {
+ ID "HermesBridge"
+ GUID "88267EB38CDC4A1B"
+ TITLE "Hermes Bridge for Workbench"
+ Dependencies {
+  "58D0FB3206B6F859"
+ }
+ Configurations {
+  GameProjectConfig PC {
+  }
+ }
+}

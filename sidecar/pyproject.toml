@@ -1,0 +1,18 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "reforger-workbench-mcp"
+version = "0.1.0"
+description = "MCP sidecar for Enfusion Workbench -> Hermes Agent bridge"
+requires-python = ">=3.11"
+dependencies = [
+    "mcp>=1.0.0",
+]
+
+[project.scripts]
+reforger-workbench-mcp = "reforger_workbench_mcp.server:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["reforger_workbench_mcp"]
